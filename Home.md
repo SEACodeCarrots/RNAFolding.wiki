@@ -11,3 +11,6 @@ Welcome to the RNAFolding wiki!
 * [What is RNA folding?](http://en.wikipedia.org/wiki/Nucleic_acid_secondary_structure)
 * [Energy chart](https://docs.google.com/a/generalassemb.ly/spreadsheets/d/1wYlmgCrgDkCmzk5kuY5e7yYvSAXK27F0eO2QhHPTZqw/edit#gid=0)
 * [Nucleic acid shorthand notation](http://en.wikipedia.org/wiki/Nucleic_acid_notation)
+
+#### Other RNA info
+* [NOVA scienceNOW: RNAi](http://www.pbs.org/wgbh/nova/body/rnai.html)
